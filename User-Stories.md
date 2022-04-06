@@ -24,9 +24,18 @@ Acceptance Criteria:
   * so that I can make changes to my posts as desired
 
 Acceptance Criteria:
+  * There should be a button under posts I created to edit that post
+  * Edit button should reveal a form prepopulated with post info and a submit and cancel button
+  * Form should contain valid data, if not errors should be displayed for user
+  * Fetch new post data on successful submission
+  * If submitted without error, form should close/hide and post should be updated with new data
 
 ### Delete
 * As a logged in user, I can delete my own posts
   * so that I can remove my own content if I decide I'd like to
 
 Acceptance Criteria:
+  * Each post should have a delete button if I created the post
+  * Perform a check to ensure the user is deleting their own post
+  * After clicking delete, prompt user to confirm or cancel
+  * Upon successful submission of request, remove post from page (without refreshing)
